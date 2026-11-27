@@ -135,7 +135,7 @@ html[lang="en"] .cert .top b{font-family:var(--serif);font-size:19px}
 @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 /* proof */
 .proof{background:linear-gradient(180deg,#e9f2ff,#dbe9ff);border-block:1px solid #cfe0f7;padding:0}
-.proof .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
+.proof .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
 .proof .p{padding:32px 22px;border-inline-start:1px solid rgba(0,101,255,.14);transition:background .3s}
 .proof .p:first-child{border-inline-start:0;padding-inline-start:0}
 .proof .p:hover{background:rgba(255,255,255,.5)}
@@ -279,8 +279,7 @@ nav ul{display:none}
 .grid2,.grid3,.svcs,.steps{grid-template-columns:1fr;gap:18px}
 .steps:before{display:none}
 .proof .wrap{grid-template-columns:1fr 1fr}
-.proof .p:nth-child(3),.proof .p:nth-child(5){border-inline-start:0;padding-inline-start:0}
-.proof .p:nth-child(5){grid-column:1/-1}
+.proof .p:nth-child(3){border-inline-start:0;padding-inline-start:0}
 .proof .p{padding:26px 18px;border-top:1px solid rgba(0,101,255,.12)}
 .proof .p:nth-child(1),.proof .p:nth-child(2){border-top:0}
 section{padding:76px 0}
@@ -479,7 +478,6 @@ html[lang="en"] .band .quote{font-family:var(--serif);font-weight:600;line-heigh
 <section class="proof" aria-label="facts">
   <div class="wrap">
     <div class="p"><b>FTA</b><span><span class="ar">مكتب وكالة ضريبية معتمد من الهيئة الاتحادية للضرائب</span><span class="en">An FTA-accredited tax agency</span></span></div>
-    <div class="p"><b data-count="100" data-prefix="+">+100</b><span><span class="ar">عميل</span><span class="en">clients served</span></span></div>
     <div class="p"><b data-count="8">8</b><span><span class="ar">خدمات ضريبية من التسجيل إلى الاعتراض</span><span class="en">tax services, from registration to objection</span></span></div>
     <div class="p"><b data-count="375000">375,000</b><span><span class="ar">درهم: حد التسجيل الإلزامي في القيمة المضافة</span><span class="en">AED: mandatory VAT registration threshold</span></span></div>
     <div class="p"><b data-count="40">40</b><span><span class="ar">يوم عمل لتقديم طلب إعادة النظر</span><span class="en">business days to file a reconsideration</span></span></div>
